@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secure Account Registration</title>
+    
+    <!-- Load Tailwind CSS for utility classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Poppins font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Link to external CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        
+        <h1 class="strong-heading">🔐 Account Registration</h1>
+        <form id="registerForm">
+
+            <div class="input-group">
+                <label for="name" class="label">Full Name</label>
+                <input type="text" id="name" class="input-field" placeholder="John Doe" required />
+                <small class="error" id="nameError"></small>
+            </div>
+
+            <div class="input-group">
+                <label for="email" class="label">Email Address</label>
+                <input type="email" id="email" class="input-field" placeholder="example@domain.com" required />
+                <small class="error" id="emailError"></small>
+            </div>
+
+            <div class="input-group">
+                <label for="phone" class="label">Phone Number (10 Digits)</label>
+                <input type="text" id="phone" class="input-field" placeholder="1234567890" maxlength="10" required />
+                <small class="error" id="phoneError"></small>
+            </div>
+
+            <div class="input-group">
+                <label for="password" class="label">Password (Min 6 Characters)</label>
+                <input type="password" id="password" class="input-field" placeholder="••••••••" required />
+                <small class="error" id="passError"></small>
+            </div>
+
+            <div class="input-group">
+                <label for="confirm" class="label">Confirm Password</label>
+                <input type="password" id="confirm" class="input-field" placeholder="••••••••" required />
+                <small class="error" id="confirmError"></small>
+            </div>
+
+            <button type="submit" class="submit-btn">Complete Registration</button>
+        </form>
+        <p id="responseMsg" class="text-sm"></p>
+    </div>
+
+    <!-- Link to external JavaScript file for logic -->
+    <script src="script.js"></script>
+</body>
+</html>
